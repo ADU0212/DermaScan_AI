@@ -1,0 +1,101 @@
+image_id,diagnosis,category_folder,file_path,benign_malignant,sex,age,anatomical_site,size_bytes
+ISIC_0000001,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000001.jpg,Unknown,female,30,Trunk,42794
+ISIC_0000005,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000005.jpg,Unknown,female,40,Trunk,66901
+ISIC_0000009,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000009.jpg,Unknown,female,30,Trunk,53011
+ISIC_0000004,"Melanoma, NOS",Melanoma__NOS,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma__NOS\ISIC_0000004.jpg,Unknown,male,80,Trunk,53851
+ISIC_0000002,"Melanoma, NOS",Melanoma__NOS,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma__NOS\ISIC_0000002.jpg,Unknown,female,60,Upper extremity,62351
+ISIC_0000008,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000008.jpg,Unknown,female,30,Trunk,47049
+ISIC_0000006,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000006.jpg,Unknown,female,25,Trunk,62960
+ISIC_0000000,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000000.jpg,Unknown,female,55,Trunk,54143
+ISIC_0000007,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000007.jpg,Unknown,female,25,Trunk,58391
+ISIC_0000003,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000003.jpg,Unknown,male,30,Upper extremity,49934
+ISIC_0000011,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000011.jpg,Unknown,female,35,Lower extremity,45851
+ISIC_0000014,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000014.jpg,Unknown,male,35,Trunk,44244
+ISIC_0000013,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000013.jpg,Unknown,female,30,Trunk,38863
+ISIC_0000010,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000010.jpg,Unknown,female,35,Trunk,46752
+ISIC_0000015,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000015.jpg,Unknown,male,35,Trunk,49699
+ISIC_0000016,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000016.jpg,Unknown,female,55,Trunk,38282
+ISIC_0000012,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000012.jpg,Unknown,male,30,Trunk,61965
+ISIC_0000017,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000017.jpg,Unknown,female,50,Trunk,108078
+ISIC_0000019,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000019.jpg,Unknown,female,30,Trunk,113081
+ISIC_0000018,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000018.jpg,Unknown,male,30,Trunk,84245
+ISIC_0000026,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000026.jpg,Unknown,female,30,Lower extremity,75273
+ISIC_0000020,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000020.jpg,Unknown,female,25,Trunk,117320
+ISIC_0000021,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000021.jpg,Unknown,female,55,Trunk,120083
+ISIC_0000025,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000025.jpg,Unknown,female,35,Lower extremity,104158
+ISIC_0000023,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000023.jpg,Unknown,female,30,Trunk,81630
+ISIC_0000022,Melanoma in situ,Melanoma_in_situ,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_in_situ\ISIC_0000022.jpg,Unknown,female,55,Lower extremity,104724
+ISIC_0000024,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000024.jpg,Unknown,male,45,Trunk,84653
+ISIC_0000027,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000027.jpg,Unknown,female,35,Trunk,90169
+ISIC_0000028,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000028.jpg,Unknown,male,60,Trunk,102958
+ISIC_0000029,"Melanoma, NOS",Melanoma__NOS,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma__NOS\ISIC_0000029.jpg,Unknown,female,45,Trunk,111680
+ISIC_0000033,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000033.jpg,Unknown,female,45,Lower extremity,71163
+ISIC_0000030,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000030.jpg,Unknown,female,55,Lower extremity,100483
+ISIC_0000031,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000031.jpg,Unknown,male,70,Upper extremity,112446
+ISIC_0000032,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000032.jpg,Unknown,female,30,Trunk,120091
+ISIC_0000034,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000034.jpg,Unknown,female,30,Trunk,107021
+ISIC_0000035,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000035.jpg,Unknown,female,25,Lower extremity,97796
+ISIC_0000036,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000036.jpg,Unknown,male,70,Upper extremity,106253
+ISIC_0000038,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000038.jpg,Unknown,female,40,Trunk,98985
+ISIC_0000037,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000037.jpg,Unknown,male,70,Trunk,91224
+ISIC_0000039,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000039.jpg,Unknown,female,60,Trunk,90700
+ISIC_0000040,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000040.jpg,Unknown,female,65,Lower extremity,76217
+ISIC_0000041,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000041.jpg,Unknown,female,40,Lower extremity,75767
+ISIC_0000042,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000042.jpg,Unknown,male,50,Trunk,107614
+ISIC_0000043,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000043.jpg,Unknown,male,35,Anogenital region,149170
+ISIC_0000044,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000044.jpg,Unknown,male,20,Trunk,111916
+ISIC_0000046,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000046.jpg,Unknown,female,60,Upper extremity,88938
+ISIC_0000045,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000045.jpg,Unknown,male,30,Lower extremity,102116
+ISIC_0000047,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000047.jpg,Unknown,male,70,Lower extremity,75501
+ISIC_0000049,Melanoma in situ,Melanoma_in_situ,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_in_situ\ISIC_0000049.jpg,Unknown,female,80,Trunk,125819
+ISIC_0000048,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000048.jpg,Unknown,female,50,Trunk,112887
+ISIC_0000050,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000050.jpg,Unknown,male,30,Trunk,84895
+ISIC_0000051,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000051.jpg,Unknown,male,55,Upper extremity,97629
+ISIC_0000052,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000052.jpg,Unknown,female,40,Trunk,105727
+ISIC_0000053,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000053.jpg,Unknown,female,25,Trunk,102978
+ISIC_0000055,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000055.jpg,Unknown,female,40,Trunk,83611
+ISIC_0000057,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000057.jpg,Unknown,female,40,Lower extremity,85805
+ISIC_0000054,Melanoma in situ,Melanoma_in_situ,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_in_situ\ISIC_0000054.jpg,Unknown,female,25,Lower extremity,89170
+ISIC_0000056,Melanoma in situ,Melanoma_in_situ,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_in_situ\ISIC_0000056.jpg,Unknown,female,55,Lower extremity,97404
+ISIC_0000058,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000058.jpg,Unknown,female,40,Trunk,91697
+ISIC_0000059,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000059.jpg,Unknown,female,30,Lower extremity,86214
+ISIC_0000060,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000060.jpg,Unknown,female,35,Trunk,103274
+ISIC_0000061,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000061.jpg,Unknown,female,35,Lower extremity,90528
+ISIC_0000066,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000066.jpg,Unknown,female,55,Trunk,43849
+ISIC_0000067,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000067.jpg,Unknown,female,45,Trunk,45979
+ISIC_0000062,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000062.jpg,Unknown,female,40,Trunk,101701
+ISIC_0000063,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000063.jpg,Unknown,female,45,Trunk,103655
+ISIC_0000064,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000064.jpg,Unknown,female,40,Trunk,99685
+ISIC_0000065,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000065.jpg,Unknown,female,30,Trunk,86555
+ISIC_0000068,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000068.jpg,Unknown,female,35,Trunk,53064
+ISIC_0000069,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000069.jpg,Unknown,female,15,Trunk,56436
+ISIC_0000070,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000070.jpg,Unknown,male,25,Trunk,41259
+ISIC_0000071,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000071.jpg,Unknown,male,25,Trunk,47072
+ISIC_0000072,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000072.jpg,Unknown,male,85,Trunk,51857
+ISIC_0000075,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000075.jpg,Unknown,female,50,Trunk,72583
+ISIC_0000077,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000077.jpg,Unknown,male,80,Upper extremity,80099
+ISIC_0000074,Melanoma in situ,Melanoma_in_situ,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_in_situ\ISIC_0000074.jpg,Unknown,male,25,Lower extremity,82098
+ISIC_0000073,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000073.jpg,Unknown,female,20,Trunk,44082
+ISIC_0000076,Melanoma Invasive,Melanoma_Invasive,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_Invasive\ISIC_0000076.jpg,Unknown,male,55,Trunk,102170
+ISIC_0000078,Melanoma in situ,Melanoma_in_situ,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Melanoma_in_situ\ISIC_0000078.jpg,Unknown,male,85,Trunk,93569
+ISIC_0000081,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000081.jpg,Unknown,Unknown,Unknown,Unknown,208109
+ISIC_0000079,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000079.jpg,Unknown,female,55,Lower extremity,82702
+ISIC_0000083,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000083.jpg,Unknown,Unknown,Unknown,Unknown,218917
+ISIC_0000084,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000084.jpg,Unknown,Unknown,Unknown,Unknown,303468
+ISIC_0000080,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000080.jpg,Unknown,Unknown,Unknown,Unknown,536485
+ISIC_0000085,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000085.jpg,Unknown,Unknown,Unknown,Unknown,262914
+ISIC_0000086,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000086.jpg,Unknown,Unknown,Unknown,Unknown,372241
+ISIC_0000082,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000082.jpg,Unknown,Unknown,Unknown,Unknown,236436
+ISIC_0000087,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000087.jpg,Unknown,Unknown,Unknown,Unknown,206158
+ISIC_0000088,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000088.jpg,Unknown,Unknown,Unknown,Unknown,264124
+ISIC_0000089,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000089.jpg,Unknown,Unknown,Unknown,Unknown,218277
+ISIC_0000092,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000092.jpg,Unknown,Unknown,Unknown,Unknown,153027
+ISIC_0000091,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000091.jpg,Unknown,Unknown,Unknown,Unknown,241608
+ISIC_0000093,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000093.jpg,Unknown,Unknown,Unknown,Unknown,245721
+ISIC_0000094,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000094.jpg,Unknown,Unknown,Unknown,Unknown,242115
+ISIC_0000097,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000097.jpg,Unknown,Unknown,Unknown,Unknown,274065
+ISIC_0000096,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000096.jpg,Unknown,Unknown,Unknown,Unknown,225396
+ISIC_0000090,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000090.jpg,Unknown,Unknown,Unknown,Unknown,622938
+ISIC_0000098,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000098.jpg,Unknown,Unknown,Unknown,Unknown,342204
+ISIC_0000099,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000099.jpg,Unknown,Unknown,Unknown,Unknown,282929
+ISIC_0000095,Nevus,Nevus,C:\Users\VrushanPatil\OneDrive\Desktop\DL\images\isic_dataset\Nevus\ISIC_0000095.jpg,Unknown,Unknown,Unknown,Unknown,336088

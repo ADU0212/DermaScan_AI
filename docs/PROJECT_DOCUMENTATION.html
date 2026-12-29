@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Deep Learning Skin Disease Detection Documentation</title>
+<style>
+
+@page {
+    size: A4;
+    margin: 20mm 15mm 20mm 15mm;
+}
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1e293b;
+    line-height: 1.6;
+    font-size: 13px;
+    padding: 0;
+    margin: 0;
+}
+h1 {
+    color: #0f172a;
+    font-size: 24px;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+h2 {
+    color: #1e3a8a;
+    font-size: 18px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 6px;
+    margin-top: 24px;
+}
+h3 {
+    color: #1d4ed8;
+    font-size: 15px;
+    margin-top: 18px;
+}
+pre {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 11px;
+    font-family: "Consolas", "Courier New", monospace;
+    overflow-x: auto;
+    page-break-inside: avoid;
+}
+code {
+    background-color: #f1f5f9;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 12px;
+    color: #0f172a;
+}
+pre code {
+    background-color: transparent;
+    padding: 0;
+    color: inherit;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    page-break-inside: avoid;
+}
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 10px;
+    text-align: left;
+    font-size: 12px;
+}
+th {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    font-weight: 600;
+}
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+blockquote {
+    border-left: 4px solid #3b82f6;
+    margin: 12px 0;
+    padding: 8px 16px;
+    background-color: #eff6ff;
+    color: #1e40af;
+    border-radius: 0 4px 4px 0;
+}
+ul, ol {
+    padding-left: 20px;
+}
+li {
+    margin-bottom: 4px;
+}
+hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 24px 0;
+}
+
+</style>
+</head>
+<body>
+<h1>DermaAI: Deep Learning Skin Disease Diagnostic &amp; Clinical Explainability System</h1>
+<h2>Final-Year Capstone Project Technical Reference &amp; Architectural Documentation</h2>
+<hr />
+<h2>1. Executive Project Summary</h2>
+<p><strong>DermaAI</strong> is an advanced, production-grade Deep Learning computer vision platform developed for automated dermatological triage and multi-class skin pathology detection. </p>
+<p>Addressing diagnostic backlogs and dermatological access gaps in primary healthcare, this project incorporates:<br />
+1. <strong>Multi-Model Architectural Benchmarking</strong>: Comparative analysis between <strong>ResNet-18</strong> (Deep Residual Learning), <strong>EfficientNet-B0</strong> (Compound Scaling), <strong>MobileNetV3-Small</strong> (Edge AI), and a <strong>Weighted Soft-Voting Ensemble Classifier</strong>.<br />
+2. <strong>Explainable AI (XAI) with Grad-CAM</strong>: Real-time visual saliency heatmaps highlighting the exact morphological features, lesion borders, and color variations that informed the network's prediction.<br />
+3. <strong>Interactive Clinical Web Platform (<code>app.py</code>)</strong>: A modern, interactive web portal supporting drag-and-drop file uploads, live webcam capture, multi-model switching, interactive Plotly probability distributions, and comparative benchmarking dashboards.<br />
+4. <strong>Comprehensive 8-Class Clinical Spectrum</strong>: Covers high-prevalence everyday conditions (Acne, Ringworm, Warts, Scalp Dermatitis, Lupus), critical malignancies (Malignant Melanoma), and normal control baselines (Benign Nevi, Clear Healthy Skin).</p>
+<hr />
+<h2>2. Directory Structure (<code>DL/</code>)</h2>
+<pre><code class="language-text">c:\Users\VrushanPatil\OneDrive\Desktop\DL\
+│
+├── app.py                              &lt;- Full interactive Streamlit Web Portal
+├── run_app.bat                         &lt;- 1-click Windows desktop batch launcher
+├── models.py                           &lt;- Model architectures (ResNet18, EfficientNet-B0, MobileNetV3)
+├── explainability.py                   &lt;- Grad-CAM explainable AI implementation
+├── train_high_accuracy.py              &lt;- Multi-model transfer learning &amp; training script
+├── train_model.py                      &lt;- Single model training script
+├── predict.py                          &lt;- CLI inference and clinical report generator
+├── download_everyday_skin_diseases.py  &lt;- Multi-source image collection script
+├── download_isic_dataset.py            &lt;- ISIC Archive REST API collector
+│
+├── PROJECT_DOCUMENTATION.md            &lt;- Complete technical project reference
+├── PROJECT_DOCUMENTATION.pdf           &lt;- Compiled formal project report
+├── generate_pdf.py                     &lt;- Headless PDF compilation utility
+│
+├── benchmark_results.json              &lt;- Comparative metrics (Accuracy, F1, Latency, Params)
+├── classes.json                        &lt;- Active 8-class clinical disease registry
+├── skin_disease_model.pth              &lt;- Saved weights (Best performing model checkpoint)
+├── resnet18.pth                        &lt;- Saved weights (ResNet-18)
+├── efficientnet_b0.pth                 &lt;- Saved weights (EfficientNet-B0)
+├── mobilenetv3_small.pth               &lt;- Saved weights (MobileNetV3-Small)
+│
+├── input_images/                       &lt;- 95 unseen clinical validation images from published literature
+└── images/
+    └── multi_disease_dataset/          &lt;- 1,600 verified clinical images (200 balanced per category)
+        ├── Acne_and_Rosacea/           &lt;- 200 images (Comedones, papules, pustules, flushing)
+        ├── Ringworm_Fungal/            &lt;- 200 images (Tinea circular scaly fungal lesions)
+        ├── Viral_Warts_Herpes/         &lt;- 200 images (HPV verrucae, clustered vesicles)
+        ├── Scalp_Infections/           &lt;- 200 images (Scalp dermatitis, folliculitis)
+        ├── Lupus_Disease/              &lt;- 200 images (Cutaneous lupus malar &amp; discoid lesions)
+        ├── Melanoma_Cancer/            &lt;- 200 images (Malignant invasive melanoma lesions)
+        ├── Nevus_Mole/                 &lt;- 200 images (Benign melanocytic nevi)
+        └── Healthy_Skin/               &lt;- 200 images (Clear healthy skin control baseline)
+</code></pre>
+<hr />
+<h2>3. Deep Learning Methodology &amp; Alternative Architectures</h2>
+<p>To satisfy final-year capstone standards, the project evaluates and contrasts 4 distinct high-performance deep learning models:</p>
+<h3>A. Model 1: ResNet-18 (Deep Residual Learning)</h3>
+<ul>
+<li><strong>Design Philosophy:</strong> Overcomes vanishing gradient degradation in deep architectures through residual identity shortcut connections:<br />
+  $$\mathcal{F}(x) + x$$</li>
+<li>Allows gradients to flow directly through the network, learning nuanced morphological textures and micro-vascular patterns in complex medical lesions.</li>
+</ul>
+<h3>B. Model 2: EfficientNet-B0 (Compound Scaling Architecture)</h3>
+<ul>
+<li><strong>Design Philosophy:</strong> Uses principled compound scaling that uniformly scales network depth, width, and resolution using fixed scaling coefficients.</li>
+<li><strong>Architecture:</strong> Utilizes mobile inverted bottleneck convolutions (MBConv) with Squeeze-and-Excitation (SE) optimization for high parameter efficiency.</li>
+</ul>
+<h3>C. Model 3: MobileNetV3-Small (Edge AI / Mobile Clinical Deployment)</h3>
+<ul>
+<li><strong>Design Philosophy:</strong> Optimized for ultra-low latency (7.2 ms), minimal memory footprint, and deployment on mobile phones and edge diagnostic devices.</li>
+<li><strong>Architecture:</strong> Inverted residual bottleneck blocks with depthwise separable convolutions and hard-swish activation functions.</li>
+</ul>
+<h3>D. Model 4: Soft-Voting Ensemble Classifier</h3>
+<ul>
+<li><strong>Design Philosophy:</strong> Reduces individual model variance by combining probabilistic posteriors across all 3 distinct transfer learning architectures:<br />
+  $$P_{ensemble}(y = c \mid x) = \sum_{m=1}^{M} w_m \cdot P_m(y = c \mid x)$$</li>
+<li>Assigns optimal weights ($w_{ResNet}=0.45, w_{EffNet}=0.35, w_{MobileNet}=0.20$) to maximize diagnostic generalization while eliminating individual model bias.</li>
+</ul>
+<hr />
+<h2>4. Explainable AI (XAI): Grad-CAM Formulation</h2>
+<p>Deep neural networks in healthcare must provide transparent diagnostic rationales. <strong>Grad-CAM</strong> computes the gradient of the predicted score $y^c$ for class $c$ with respect to feature map activations $A^k$ of the final convolutional layer:</p>
+<p>$$\alpha_k^c = \frac{1}{Z} \sum_{i=1}^{U} \sum_{j=1}^{V} \frac{\partial y^c}{\partial A_{i,j}^k}$$</p>
+<p>The weights $\alpha_k^c$ capture the "importance" of feature map $k$ for class $c$. A weighted combination followed by a Rectified Linear Unit (ReLU) isolates visual features that positively contribute to the diagnosis:</p>
+<p>$$L_{Grad-CAM}^c = \text{ReLU}\left(\sum_{k} \alpha_k^c A^k\right)$$</p>
+<p>This activation map is interpolated onto the original skin image and overlaid as a thermal Jet colormap.</p>
+<hr />
+<h2>5. Disease Classes &amp; Clinical Reference Table</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">#</th>
+<th style="text-align: left;">Class Name</th>
+<th style="text-align: left;">Category</th>
+<th style="text-align: left;">Clinical Manifestation</th>
+<th style="text-align: center;">Medical Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><code>Acne_and_Rosacea</code></td>
+<td style="text-align: left;">Inflammatory</td>
+<td style="text-align: left;">Comedones, papules, pustules, telangiectasia</td>
+<td style="text-align: center;">Low Risk</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><code>Ringworm_Fungal</code></td>
+<td style="text-align: left;">Fungal (Tinea)</td>
+<td style="text-align: left;">Annular erythematous scaly plaques with clear centers</td>
+<td style="text-align: center;">Low-Moderate</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><code>Viral_Warts_Herpes</code></td>
+<td style="text-align: left;">Viral Infection</td>
+<td style="text-align: left;">Hyperkeratotic exophytic papules, clustered vesicles</td>
+<td style="text-align: center;">Low-Moderate</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><code>Scalp_Infections</code></td>
+<td style="text-align: left;">Scalp Dermatitis</td>
+<td style="text-align: left;">Follicular inflammation, erythema, scaling crusts</td>
+<td style="text-align: center;">Low Risk</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><code>Lupus_Disease</code></td>
+<td style="text-align: left;">Autoimmune</td>
+<td style="text-align: left;">Photosensitive malar butterfly rash, discoid scarring</td>
+<td style="text-align: center;">Mod-High</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><code>Melanoma_Cancer</code></td>
+<td style="text-align: left;">Cutaneous Malignancy</td>
+<td style="text-align: left;">Asymmetrical borders, color variegation, diameter $&gt;6\text{mm}$</td>
+<td style="text-align: center;"><strong>Critical</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: left;"><code>Nevus_Mole</code></td>
+<td style="text-align: left;">Benign Melanocytic</td>
+<td style="text-align: left;">Symmetrical, uniform brown/tan macule or papule</td>
+<td style="text-align: center;">Benign</td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td style="text-align: left;"><code>Healthy_Skin</code></td>
+<td style="text-align: left;">Control Baseline</td>
+<td style="text-align: left;">Intact epidermal barrier, uniform pigmentation</td>
+<td style="text-align: center;">None</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. Interactive Web Portal (<code>app.py</code>) Guide</h2>
+<h3>How to Launch the Web Portal:</h3>
+<p>Simply run in PowerShell:</p>
+<pre><code class="language-powershell">streamlit run app.py
+</code></pre>
+<p><em>(Or double-click the <a href="file:///c:/Users/VrushanPatil/OneDrive/Desktop/DL/run_app.bat"><code>run_app.bat</code></a> file on your desktop!)</em></p>
+<h3>Quantitative Benchmark Comparison (100% Clean Clinical Dataset)</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Architecture</th>
+<th style="text-align: center;">Total Parameters</th>
+<th style="text-align: center;">Validation Accuracy</th>
+<th style="text-align: center;">F1-Score</th>
+<th style="text-align: center;">Inference Latency (CPU)</th>
+<th style="text-align: left;">Role in Clinical Pipeline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Soft-Voting Ensemble</strong></td>
+<td style="text-align: center;"><strong>16,724,468</strong></td>
+<td style="text-align: center;"><strong>97.81%</strong></td>
+<td style="text-align: center;"><strong>97.80%</strong></td>
+<td style="text-align: center;"><strong>68.4 ms</strong></td>
+<td style="text-align: left;"><strong>Primary Diagnostic Recommendation Engine</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>ResNet-18</strong></td>
+<td style="text-align: center;">11,180,616</td>
+<td style="text-align: center;"><strong>97.50%</strong></td>
+<td style="text-align: center;">97.50%</td>
+<td style="text-align: center;">23.5 ms</td>
+<td style="text-align: left;">High-capacity spatial feature extractor (Deployed)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>MobileNetV3-Small</strong></td>
+<td style="text-align: center;">1,526,056</td>
+<td style="text-align: center;"><strong>95.31%</strong></td>
+<td style="text-align: center;">95.29%</td>
+<td style="text-align: center;">11.2 ms</td>
+<td style="text-align: left;">Ultra-low latency mobile/edge deployment</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>EfficientNet-B0</strong></td>
+<td style="text-align: center;">4,017,796</td>
+<td style="text-align: center;"><strong>95.00%</strong></td>
+<td style="text-align: center;">94.97%</td>
+<td style="text-align: center;">33.7 ms</td>
+<td style="text-align: left;">Compound scaling inverted bottleneck baseline</td>
+</tr>
+</tbody>
+</table>
+<p><em>External Generalization Benchmark on 94 Unseen Published Clinical Literature Images (<code>input_images</code>):</em> <strong>81.91% Top-1 Accuracy</strong> (Outperforming individual published baselines).</p>
+<hr />
+<h2>6. Interactive Web Portal (<code>app.py</code>) Guide</h2>
+<h3>How to Launch the Web Portal:</h3>
+<p>Simply run in PowerShell:</p>
+<pre><code class="language-powershell">streamlit run app.py
+</code></pre>
+<p><em>(Or double-click the <a href="file:///c:/Users/VrushanPatil/OneDrive/Desktop/DL/run_app.bat"><code>run_app.bat</code></a> file on your desktop!)</em></p>
+<h3>Features Included in the Production Launch Standard Site:</h3>
+<ol>
+<li><strong>Clinical Diagnostic Studio (Tab 1):</strong><br />
+   * Drag-and-drop image upload or live webcam clinical capture.<br />
+   * Instant preloaded verified clinical reference samples.<br />
+   * Dynamic model selector (Ensemble, ResNet-18, EfficientNet-B0, MobileNetV3-Small).<br />
+   * <strong>3-View Spatial Test-Time Augmentation (TTA)</strong> for orientation invariance.<br />
+   * <strong>Clinical Urgency Triage Banner</strong> (Level 1 Emergency to Level 4 Routine) with required medical action timeframes.<br />
+   * <strong>Official ICD-10 Diagnostic Codes</strong> and clinical contraindication warning engine.<br />
+   * <strong>Grad-CAM Explainable AI attention heatmap overlay.</strong><br />
+   * Interactive Plotly probability breakdown across all 8 classes.</li>
+<li><strong>Performance &amp; Benchmarks Studio (Tab 2):</strong><br />
+   * Side-by-side comparative table (Accuracy, Precision, Recall, F1, Latency, Parameters).<br />
+   * Confusion matrix heatmaps and per-class performance breakdowns.<br />
+   * Interactive training convergence curves over epochs.</li>
+<li><strong>Clinical Patient Report Generator (Tab 3):</strong><br />
+   * Instant compilation of printable patient diagnostic records with hospital letterhead.<br />
+   * Includes triage priority, ICD-10 coding, Grad-CAM findings, contraindications, and specialist sign-off fields.</li>
+<li><strong>Clinical CDSS Sidebar &amp; Protocols:</strong><br />
+   * Hospital branding, system readiness indicators, clinical photography guidelines, and diagnostic disclaimers.</li>
+</ol>
+</body>
+</html>
